@@ -1,0 +1,11 @@
+{
+    "id": "invalidunits.capes",
+    "name": "The Cape mod",
+    "version": "v1.0",
+    "requirements": [],
+    "requirements_names": [],
+    "target_game_version": "v1.10.4",
+    "authors": "invalidunits",
+    "description": "Meadow's capes come to single player. (If everyone in the lobby has the mod, you'll all be able to share awesome capes)",
+    "tags": ["Game Mechanics"]
+}

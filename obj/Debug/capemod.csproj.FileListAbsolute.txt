@@ -1,0 +1,7 @@
+/home/main/Projects/capemod/mod/plugins/capemod.dll
+/home/main/Projects/capemod/mod/plugins/capemod.pdb
+/home/main/Projects/capemod/obj/Debug/capemod.csproj.AssemblyReference.cache
+/home/main/Projects/capemod/obj/Debug/capemod.GeneratedMSBuildEditorConfig.editorconfig
+/home/main/Projects/capemod/obj/Debug/capemod.csproj.CoreCompileInputs.cache
+/home/main/Projects/capemod/obj/Debug/capemod.dll
+/home/main/Projects/capemod/obj/Debug/capemod.pdb

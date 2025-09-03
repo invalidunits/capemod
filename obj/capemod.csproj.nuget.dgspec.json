@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/main/Projects/capemod/capemod.csproj": {}
+  },
+  "projects": {
+    "/home/main/Projects/capemod/capemod.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/main/Projects/capemod/capemod.csproj",
+        "projectName": "capemod",
+        "projectPath": "/home/main/Projects/capemod/capemod.csproj",
+        "packagesPath": "/home/main/.nuget/packages/",
+        "outputPath": "/home/main/Projects/capemod/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/main/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net481"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net481": {
+            "targetAlias": "net481",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net481": {
+          "targetAlias": "net481",
+          "dependencies": {
+            "Microsoft.NETFramework.ReferenceAssemblies": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.0.3, )",
+              "autoReferenced": true
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/9.0.109/RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
